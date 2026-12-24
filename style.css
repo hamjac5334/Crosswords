@@ -20,3 +20,6 @@ button,select{font:inherit;padding:.4rem .8rem;border:2px solid var(--ink);backg
 ul{list-style:none;padding:0}
 li button{width:100%;text-align:left;border:0;background:none;padding:.35rem}
 li button.on{background:var(--word)}
+.cell { container-type: inline-size; min-width: 0; }
+.cell input { position: absolute; inset: 0; min-width: 0; font-size: 65cqw; }
+.cell span { font-size: clamp(7px, 30cqw, 11px); z-index: 1; }
