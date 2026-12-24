@@ -43,3 +43,8 @@ main { gap: 1rem; }
 button, select { font-family: Nunito, sans-serif; border-radius: 999px; box-shadow: 2px 2px 0 var(--ink); }
 li button { box-shadow: none; border-radius: 10px; }
 #close { box-shadow: none; }
+
+:root { --paper:#8f89e0; --ink:#1c1845; }
+h1 { font-family: Pacifico, cursive; font-weight: 400; font-style: normal; color: #fff8ee; text-shadow: 3px 3px 0 var(--ink); }
+header { border-bottom-color: #fff8ee; }
+.cell { border-color: var(--ink); }
