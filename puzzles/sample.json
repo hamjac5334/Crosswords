@@ -1,0 +1,17 @@
+{
+  "grid": ["HEART", "EMBER", "ABUSE", "RESIN", "TREND"],
+  "across": {
+    "1": "It beats in your chest",
+    "6": "Glowing bit of a dying fire",
+    "7": "Mistreat",
+    "8": "Sticky stuff from a pine",
+    "9": "What’s in fashion"
+  },
+  "down": {
+    "1": "Center of the matter",
+    "2": "Coal that’s still warm",
+    "3": "Use wrongly",
+    "4": "Material that can set into amber",
+    "5": "General direction"
+  }
+}
