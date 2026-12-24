@@ -1,0 +1,31 @@
+{
+ "grid": [
+  "#####ZAMBEZI",
+  "######N#####",
+  "##FJORD#####",
+  "######O####A",
+  "####B#R####T",
+  "#I##A#R#L##A",
+  "#SURINAME##C",
+  "#T##K###S##A",
+  "BHUTAN##O##M",
+  "#M##L#ASTANA",
+  "#U######H###",
+  "#S##BOSPORUS"
+ ],
+ "across": {
+  "1": "River over Victoria Falls",
+  "3": "Glacier-carved sea inlet",
+  "8": "Dutch-speaking South American nation",
+  "9": "Kingdom whose capital is Thimphu",
+  "10": "Capital of Kazakhstan",
+  "11": "Strait that divides Istanbul"
+ },
+ "down": {
+  "2": "Microstate in the Pyrenees",
+  "4": "Very dry desert in northern Chile",
+  "5": "World's deepest lake",
+  "6": "Narrow strip joining two landmasses",
+  "7": "Country encircled by South Africa"
+ }
+}

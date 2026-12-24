@@ -1,0 +1,31 @@
+{
+ "grid": [
+  "ATP#########",
+  "C##########R",
+  "T#TUBULIN##I",
+  "I#####Y####B",
+  "NUCLEUS####O",
+  "##Y###O##K#S",
+  "MITOSIS##I#O",
+  "##O###O##N#M",
+  "##S#MEMBRANE",
+  "##O###E##S##",
+  "GOLGI####E##",
+  "############"
+ ],
+ "across": {
+  "1": "Cell's energy currency",
+  "3": "Building block of microtubules",
+  "5": "Holds most of a cell's DNA",
+  "8": "Division into two identical nuclei",
+  "9": "Phospholipid bilayer",
+  "10": "Apparatus that sorts and ships proteins"
+ },
+ "down": {
+  "1": "Protein of microfilaments",
+  "2": "Site of protein synthesis",
+  "4": "Organelle full of digestive enzymes",
+  "6": "Fluid part of the cytoplasm",
+  "7": "Enzyme that adds phosphates"
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "grid": [
+  "####C#W#####",
+  "METHODIST###",
+  "####N#N#####",
+  "O#C#W#S#####",
+  "R#A#A#T##W##",
+  "A#REYNOLDA#D",
+  "N#O###N##R#E",
+  "GOLD#####R#A",
+  "E#I######I#C",
+  "##N######O#O",
+  "QUAD#####R#N",
+  "####ARKANSAS"
+ ],
+ "across": {
+  "3": "Church tied to Hendrix",
+  "7": "Historic estate beside Wake's campus",
+  "9": "Wake color paired with black",
+  "10": "Grassy campus center",
+  "11": "State where Hendrix is"
+ },
+ "down": {
+  "1": "Arkansas home of Hendrix",
+  "2": "___-Salem, home of Wake Forest",
+  "4": "Hendrix color paired with black",
+  "5": "Wake's state is North ___",
+  "6": "Hendrix athletic nickname",
+  "8": "Wake's Demon ___"
+ }
+}

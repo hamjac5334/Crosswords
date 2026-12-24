@@ -1,0 +1,31 @@
+{
+ "grid": [
+  "PALACE######",
+  "A###A##OPERA",
+  "S###N####U##",
+  "T##HABSBURG#",
+  "R###L#C##O##",
+  "Y#####H##P##",
+  "####DANUBE##",
+  "###E##I#####",
+  "###U##TIVOLI",
+  "###R##Z#####",
+  "#SMORREBROD#",
+  "######L#####"
+ ],
+ "across": {
+  "1": "Amalienborg or Schonbrunn",
+  "3": "Both cities have a famous house for it",
+  "5": "Dynasty that ruled from Vienna",
+  "7": "Vienna's river",
+  "9": "Copenhagen's pleasure garden",
+  "10": "Danish open-faced sandwich"
+ },
+ "down": {
+  "1": "A 'Danish' is called Viennese bread in Denmark, and is one",
+  "2": "Waterway at Nyhavn",
+  "4": "Continent of both",
+  "6": "Breaded Viennese cutlet",
+  "8": "Money used in Vienna but not Copenhagen"
+ }
+}

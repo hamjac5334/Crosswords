@@ -1,0 +1,32 @@
+{
+ "grid": [
+  "########P#H#",
+  "GABA#D##O#I#",
+  "L##MYELIN#P#",
+  "I##Y#N##S#P#",
+  "A##G#D####O#",
+  "#C#D#R#N##C#",
+  "DOPAMINE##A#",
+  "#R#L#T#U##M#",
+  "#T#A#E#R##P#",
+  "#E#####O##U#",
+  "AXON#SYNAPSE",
+  "############"
+ ],
+ "across": {
+  "3": "Main inhibitory transmitter",
+  "6": "Fatty insulation on nerve fibers",
+  "9": "Transmitter lost in Parkinson's pathways",
+  "10": "It carries impulses away from the soma",
+  "11": "Junction where neurons communicate"
+ },
+ "down": {
+  "1": "Brainstem bridge",
+  "2": "Vital for forming new memories",
+  "3": "Non-neuronal support cells",
+  "4": "Almond-shaped hub for fear",
+  "5": "Branch that receives signals",
+  "7": "Brain's outer layer",
+  "8": "Signaling cell of the brain"
+ }
+}

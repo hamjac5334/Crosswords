@@ -1,0 +1,31 @@
+{
+ "grid": [
+  "######A#####",
+  "###H##H#####",
+  "##KAFKA####T",
+  "###M##B##M#O",
+  "##PLOT###O#L",
+  "###E#####R#S",
+  "#GATSBY##R#T",
+  "#####R###I#O",
+  "#####ODYSSEY",
+  "AUSTEN###O##",
+  "#####T###N##",
+  "##ORWELL####"
+ ],
+ "across": {
+  "3": "'The Metamorphosis' author",
+  "6": "Sequence of events",
+  "7": "Fitzgerald's Jay",
+  "9": "Homer's tale of a long trip home",
+  "10": "'Emma' author",
+  "11": "'1984' author"
+ },
+ "down": {
+  "1": "Captain after a white whale",
+  "2": "Prince of Denmark",
+  "4": "'War and Peace' author",
+  "5": "'Beloved' author",
+  "8": "Surname of three sisters"
+ }
+}

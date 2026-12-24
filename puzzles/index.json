@@ -1,4 +1,46 @@
 [
-  { "title": "Mini #1", "file": "mini.json" },
-  { "title": "Sample mini", "file": "sample.json" }
+ {
+  "title": "Geography: easy",
+  "file": "geo-easy.json"
+ },
+ {
+  "title": "Geography: advanced",
+  "file": "geo-advanced.json"
+ },
+ {
+  "title": "Copenhagen",
+  "file": "copenhagen.json"
+ },
+ {
+  "title": "Vienna",
+  "file": "vienna.json"
+ },
+ {
+  "title": "Copenhagen and Vienna",
+  "file": "two-capitals.json"
+ },
+ {
+  "title": "Cell biology",
+  "file": "cell-bio.json"
+ },
+ {
+  "title": "Neuroscience",
+  "file": "neuroscience.json"
+ },
+ {
+  "title": "Wake Forest and Hendrix",
+  "file": "colleges.json"
+ },
+ {
+  "title": "Poetry",
+  "file": "poetry.json"
+ },
+ {
+  "title": "Literature",
+  "file": "literature.json"
+ },
+ {
+  "title": "Historic artists",
+  "file": "artists.json"
+ }
 ]

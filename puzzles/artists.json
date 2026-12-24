@@ -1,0 +1,31 @@
+{
+ "grid": [
+  "##MONET#####",
+  "##U###U#R###",
+  "##N#VERMEER#",
+  "##C###N#M#A#",
+  "##H###E#B#P#",
+  "####P#R#R#H#",
+  "#DALI###A#A#",
+  "####CEZANNE#",
+  "####A###D#L#",
+  "DEGAS###T###",
+  "####S#######",
+  "###GOYA#####"
+ ],
+ "across": {
+  "1": "Painter of water lilies",
+  "4": "'Girl with a Pearl Earring' painter",
+  "7": "Surrealist of melting clocks",
+  "8": "Post-Impressionist of apples",
+  "9": "Painter of ballet dancers",
+  "10": "Spanish painter of 'The Third of May 1808'"
+ },
+ "down": {
+  "1": "'The Scream' painter",
+  "2": "British master of hazy seascapes",
+  "3": "'The Night Watch' painter",
+  "5": "'The School of Athens' painter",
+  "6": "Co-founder of Cubism"
+ }
+}

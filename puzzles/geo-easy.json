@@ -1,0 +1,24 @@
+{
+ "grid": [
+  "###ROME#",
+  "####C###",
+  "#NILE###",
+  "A#T#ALPS",
+  "SPAIN#E#",
+  "I#L###R#",
+  "A#Y###U#",
+  "########"
+ ],
+ "across": {
+  "1": "City on the Tiber",
+  "3": "River through Cairo",
+  "6": "Range that includes Mont Blanc",
+  "8": "Madrid's country"
+ },
+ "down": {
+  "2": "Atlantic or Pacific",
+  "4": "Boot-shaped country",
+  "5": "Largest continent",
+  "7": "Home of Machu Picchu"
+ }
+}

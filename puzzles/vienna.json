@@ -1,0 +1,29 @@
+{
+ "grid": [
+  "#W########P",
+  "SACHER####R",
+  "#L#O##OPERA",
+  "#T#F######T",
+  "#Z#B#DANUBE",
+  "###U##U###R",
+  "#STRAUSS###",
+  "###G##T####",
+  "#####FREUD#",
+  "######I####",
+  "###MOZART##"
+ ],
+ "across": {
+  "3": "Hotel famous for its chocolate torte",
+  "5": "State ___, on the Ringstrasse",
+  "6": "River through the city",
+  "8": "Family name of a 'Waltz King'",
+  "9": "Father of psychoanalysis",
+  "10": "Composer of 'The Magic Flute'"
+ },
+ "down": {
+  "1": "Dance in three-quarter time",
+  "2": "Park with a giant Ferris wheel",
+  "4": "Habsburg winter palace",
+  "7": "Country it leads"
+ }
+}

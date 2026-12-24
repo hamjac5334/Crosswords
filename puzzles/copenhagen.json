@@ -1,0 +1,29 @@
+{
+ "grid": [
+  "#BOHR#K##H#",
+  "#I####R##Y#",
+  "#C##D#O##G#",
+  "#Y##E#N##G#",
+  "#C#ANDERSEN",
+  "#L##M###T#Y",
+  "MERMAID#R#H",
+  "####R##NOMA",
+  "####K###G#V",
+  "########E#N",
+  "########T##"
+ ],
+ "across": {
+  "1": "Physicist Niels",
+  "5": "Author of 'The Ugly Duckling'",
+  "8": "Little statue on the waterfront",
+  "9": "Restaurant famed for New Nordic cuisine"
+ },
+ "down": {
+  "1": "A favorite way to commute here",
+  "2": "Danish currency unit",
+  "3": "Danish coziness",
+  "4": "Country it leads",
+  "6": "Famous pedestrian shopping street",
+  "7": "Canal lined with colorful townhouses"
+ }
+}
