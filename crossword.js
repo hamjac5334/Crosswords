@@ -140,6 +140,10 @@ function save() {
   try { localStorage.setItem("xw:" + file, JSON.stringify(data)); } catch {}
   const solved = Object.values(cells).every(c => c.input.value === c.answer);
   $("status").textContent = solved ? "Solved! Every letter is correct." : "";
+  if (solved && puzzle.image && !$("prize").open) {
+    $("prizeImg").src = puzzle.image;
+    $("prize").showModal();
+  }
 }
 
 $("check").onclick = () => {
@@ -165,3 +169,6 @@ $("clear").onclick = () => {
 };
 
 start();
+
+$("close").onclick = () => $("prize").close();
+$("prize").oncancel = e => e.preventDefault(); // keeps Esc from closing it
