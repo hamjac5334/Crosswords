@@ -1,5 +1,9 @@
 [
  {
+  "title": "US",
+  "file": "us.json"
+ },
+ {
   "title": "Geography: easy",
   "file": "geo-easy.json"
  },
@@ -30,10 +34,6 @@
  {
   "title": "Wake Forest and Hendrix",
   "file": "colleges.json"
- },
- {
-  "title": "Poetry",
-  "file": "poetry.json"
  },
  {
   "title": "Literature",
