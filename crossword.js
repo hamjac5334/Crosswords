@@ -9,7 +9,7 @@ async function getJSON(url) {
 
 async function start() {
   try {
-    const list = await getJSON("puzzles/index.json");
+    const list = await getJSON("puzzles/sample.json");
     for (const p of list) $("picker").add(new Option(p.title, p.file));
     $("picker").onchange = () => load($("picker").value).catch(fail);
     await load(list[0].file);
