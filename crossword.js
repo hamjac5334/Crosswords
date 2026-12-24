@@ -32,6 +32,7 @@ function build() {
   cells = {}; words = []; let n = 0;
   $("grid").innerHTML = $("across").innerHTML = $("down").innerHTML = $("status").textContent = "";
   $("grid").style.gridTemplateColumns = `repeat(${cols},1fr)`;
+  $("grid").style.width = `min(${Math.max(420, cols * 32)}px, calc(100vw - 2rem))`;
 
   for (let r = 0; r < rows; r++) for (let c = 0; c < cols; c++) {
     const el = document.createElement("div");
