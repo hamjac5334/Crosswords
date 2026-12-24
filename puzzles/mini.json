@@ -1,0 +1,23 @@
+{
+  "grid": [
+    "#TEA#",
+    "TRAIN",
+    "EAGLE",
+    "AILED",
+    "#NED#"
+  ],
+  "across": {
+    "1": "Drink steeped in a pot",
+    "4": "It runs on rails",
+    "6": "Bird on the Great Seal of the U.S.",
+    "7": "Was under the weather",
+    "8": "Flanders of \"The Simpsons\""
+  },
+  "down": {
+    "1": "Prepare for a marathon",
+    "2": "Two under par",
+    "3": "Felt poorly",
+    "4": "Earl Grey, for one",
+    "5": "___ Stark of \"Game of Thrones\""
+  }
+}
