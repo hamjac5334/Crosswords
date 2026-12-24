@@ -27,3 +27,19 @@ li button.on{background:var(--word)}
 #prize::backdrop { background: rgba(0,0,0,.75); }
 #prize img { display: block; max-width: 80vw; max-height: 75vh; }
 #close { position: absolute; top: .5rem; right: .5rem; border: 0; background: none; color: #000; font-size: 1.6rem; }
+
+:root { --paper:#fff8ee; --cell:#fff; --ink:#35306b; --word:#dcd9ff; --active:#ffb4a2; }
+body { max-width: 1300px; padding: .5rem 1rem; font-family: Nunito, sans-serif; }
+header { border-bottom: 3px dashed #8f89e0; margin-bottom: .5rem; }
+h1, h2 { font-family: Fraunces, serif; margin: .4rem 0; }
+h1 { font-weight: 900; font-style: italic; color: #6c63c7; }
+main { gap: 1rem; }
+
+#grid { gap: 2px; padding: 0; background: none; }
+.cell { border: 2px solid #8f89e0; border-radius: 22%; }
+.cell.block { background: none; border: 0; }
+.cell input { font-family: Fraunces, serif; border-radius: 22%; }
+
+button, select { font-family: Nunito, sans-serif; border-radius: 999px; box-shadow: 2px 2px 0 var(--ink); }
+li button { box-shadow: none; border-radius: 10px; }
+#close { box-shadow: none; }
