@@ -1,0 +1,37 @@
+{
+  "grid": [
+    "#######################G",
+    "#######################O",
+    "######F###########P####O",
+    "######A##########MONKEYS",
+    "WINSTON###########R####E",
+    "#####C############C#####",
+    "###GREATERPRAIRIECHICKEN",
+    "#####A##############O###",
+    "#####N######PERIWINKLE##",
+    "BANANABREAD##A##O###O###",
+    "#####L#######R##R###S###",
+    "#NOODLES#####L##D###T###",
+    "#####E#######S##L###R###",
+    "#####Y##########E##LUNA#",
+    "####################M###"
+  ],
+  "across": {
+    "4": "Barrel-of-___ (or her top-tier pajama print)",
+    "5": "Feline friend who shares a name with a North Carolina \"twin\" city",
+    "7": "National Geographic Assignment",
+    "9": "A sea snail, a flower, or her favorite hue",
+    "12": "Go-to fruity baking item",
+    "13": "Ramen, udon, or \"Don't Forget the ...\"",
+    "14": "Earth's nighttime orb or a very good girl"
+  },
+  "down": {
+    "1": "Honking fostered houseguest",
+    "2": "Breezy stand-in when the laundry machine won't do",
+    "3": "Spot for rocking chairs, sweet tea, or dinner dates",
+    "6": "A coastal narrow street, or our first live show together",
+    "8": "\"Liquid gold\" for newborns (even in powdered form)",
+    "10": "British nobles—or the spot where we met",
+    "11": "NYT game played together"
+  }
+}
