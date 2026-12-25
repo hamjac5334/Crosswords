@@ -48,3 +48,4 @@ li button { box-shadow: none; border-radius: 10px; }
 .cell span { top: 1px; left: 2px; font-size: clamp(6px, 24cqw, 9px); }
 .cell input { font-size: 55cqw; padding-top: 12%; }
 h1 { color: #000; }
+:root { --active: #ffd447; }
