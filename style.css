@@ -50,3 +50,5 @@ li button { box-shadow: none; border-radius: 10px; }
 h1 { color: #000; }
 :root { --active: #ffd447; }
 .cell, .cell input { border-radius: 0; }
+
+h1, h2 { font-family: Nunito, sans-serif; font-style: normal; font-weight: 700; }
