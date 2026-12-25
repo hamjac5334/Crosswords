@@ -49,3 +49,4 @@ li button { box-shadow: none; border-radius: 10px; }
 .cell input { font-size: 55cqw; padding-top: 12%; }
 h1 { color: #000; }
 :root { --active: #ffd447; }
+.cell, .cell input { border-radius: 0; }
